@@ -1,4 +1,6 @@
-#1. Usage
+Up-to-date information about the project can be found [here](http://adrian.tilita.ro/tag/fileio/).
+
+#1. Simple Usage
 ```
 <?php
 require_once dirname(__FILE__) . '/../vendor/autoload.php';
@@ -46,3 +48,5 @@ if (true === $file->delete()) {
     echo "The file was successfully deleted!" . "\n";
 }
 ```
+# 2. Changelog
+* **v0.1.0** (01/23/2017) - Initial release
