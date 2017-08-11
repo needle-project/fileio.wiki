@@ -1,7 +1,7 @@
 Up-to-date information about the project can be found [here](http://adrian.tilita.ro/tag/fileio/).
 
 #1. Simple Usage
-```
+```php
 <?php
 require_once dirname(__FILE__) . '/../vendor/autoload.php';
 
@@ -49,4 +49,9 @@ if (true === $file->delete()) {
 }
 ```
 # 2. Changelog
+* **v0.4.0** (05/30/2017) - Adapted code to support PHP 5.5 as minimum platform requirment
+* **v0.3.1** (03/30/2017) - Fixed path helper splitFilename bug
+* **v0.3.0** (03/30/2017) - Added prepend / append content, added new getArray and getObject in content Api
+* **v0.2.0** (03/28/2017) - Added YAML content support
+* **v0.1.1** (02/06/2017) - Moved error-to-exception handler to external dependency
 * **v0.1.0** (01/23/2017) - Initial release
