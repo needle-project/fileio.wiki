@@ -1,6 +1,6 @@
 Up-to-date information about the project can be found [here](http://adrian.tilita.ro/tag/fileio/).
 
-#1. Simple Usage
+# 1. Simple Usage
 ```php
 <?php
 require_once dirname(__FILE__) . '/../vendor/autoload.php';
